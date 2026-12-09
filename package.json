@@ -1,0 +1,30 @@
+{
+  "name": "smart-contract-deploy",
+  "version": "0.1.0",
+  "description": "Compile and deploy a Solidity smart contract to the Autheo testnet with one command.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": {
+    "sc-deploy": "bin/sc-deploy.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "check": "node bin/sc-deploy.js check",
+    "test": "node tests/run.js",
+    "test:live": "node tests/run.js --live"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.24"
+  },
+  "devDependencies": {
+    "ganache": "^7.9.2"
+  }
+}
